@@ -9,4 +9,4 @@ SELECT
 FROM Register r
 CROSS JOIN count_user cu
 GROUP BY r.contest_id, cu.user_count
-ORDER BY percentage DESC, r.contest_id ASC;
+ORDER BY percentage DESC, r.contest_id ASC
